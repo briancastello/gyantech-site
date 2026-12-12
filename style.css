@@ -69,7 +69,30 @@ h1::after {
   color: var(--ink-2);
 }
 
-.contact { margin: 32px 0 0; font-size: 1.05rem; }
+.demo { margin: 32px 0 0; }
+
+.button {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 999px;
+  background: var(--navy);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.05rem;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(21, 26, 40, 0.18);
+}
+
+.button:hover { background: var(--gold); }
+
+.button:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+@media (prefers-color-scheme: dark) {
+  .button { background: var(--gold); color: var(--navy); }
+  .button:hover { background: #e2bb72; }
+}
+
+.contact { margin: 20px 0 0; font-size: 1.05rem; }
 
 .contact a {
   color: var(--ink);
