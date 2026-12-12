@@ -1,0 +1,90 @@
+:root {
+  --navy: #151a28;
+  --gold: #b8893a;
+  --page: #f7f5f0;
+  --ink: #151a28;
+  --ink-2: #5b6170;
+  color-scheme: light dark;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root { --page: #11151f; --ink: #eef0f4; --ink-2: #a3a9b6; --gold: #d0a456; }
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--page);
+  color: var(--ink);
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 48px 24px;
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+.logo {
+  width: clamp(88px, 22vw, 128px);
+  height: auto;
+  border-radius: 22%;
+  box-shadow: 0 6px 24px rgba(21, 26, 40, 0.15);
+}
+
+h1 {
+  margin: 28px 0 0;
+  font-size: clamp(2rem, 7vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+h1::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  margin: 18px auto 0;
+  border-radius: 2px;
+  background: var(--gold);
+}
+
+.line {
+  margin: 22px 0 0;
+  font-size: clamp(1.05rem, 3.6vw, 1.25rem);
+  color: var(--ink-2);
+}
+
+.contact { margin: 32px 0 0; font-size: 1.05rem; }
+
+.contact a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 2px solid var(--gold);
+  padding-bottom: 2px;
+}
+
+.contact a:hover, .contact a:focus-visible { color: var(--gold); }
+
+.contact a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
+
+footer {
+  text-align: center;
+  padding: 20px 16px 28px;
+  font-size: 0.85rem;
+  color: var(--ink-2);
+}
