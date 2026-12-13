@@ -35,37 +35,59 @@ main {
   justify-content: center;
   text-align: center;
   padding: 48px 24px;
-  max-width: 40rem;
+  max-width: 46rem;
   margin: 0 auto;
 }
 
-.logo {
-  width: clamp(88px, 22vw, 128px);
-  height: auto;
-  border-radius: 22%;
-  box-shadow: 0 6px 24px rgba(21, 26, 40, 0.15);
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
 }
 
-h1 {
-  margin: 28px 0 0;
-  font-size: clamp(2rem, 7vw, 3rem);
+.logo {
+  width: clamp(48px, 12vw, 64px);
+  height: auto;
+  border-radius: 22%;
+  box-shadow: 0 4px 16px rgba(21, 26, 40, 0.15);
+}
+
+.wordmark {
+  font-size: clamp(1.4rem, 5vw, 1.75rem);
   font-weight: 700;
   letter-spacing: -0.01em;
 }
 
-h1::after {
+h1 {
+  margin: 36px 0 0;
+  font-size: clamp(2.1rem, 8vw, 3.4rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.sub {
+  margin: 16px 0 0;
+  font-size: clamp(1.15rem, 4vw, 1.4rem);
+  font-weight: 500;
+  color: var(--ink-2);
+}
+
+.sub::after {
   content: "";
   display: block;
   width: 48px;
   height: 3px;
-  margin: 18px auto 0;
+  margin: 24px auto 0;
   border-radius: 2px;
   background: var(--gold);
 }
 
 .line {
-  margin: 22px 0 0;
-  font-size: clamp(1.05rem, 3.6vw, 1.25rem);
+  margin: 24px 0 0;
+  font-size: clamp(1rem, 3.4vw, 1.1rem);
+  max-width: 36rem;
   color: var(--ink-2);
 }
 
